@@ -1,5 +1,12 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Implementation
+
+- Backend: Implemented and debugged with learning guidance.
+- Frontend: AI-assisted interface for demonstrating API functionality.
+- Database: Neon PostgreSQL.
+- API testing: curl and browser interface.
+
 ## Getting Started
 
 First, run the development server:
