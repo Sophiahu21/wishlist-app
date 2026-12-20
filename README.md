@@ -2,8 +2,8 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Implementation
 
-- Backend: Implemented and debugged with learning guidance.
-- Frontend: AI-assisted interface for demonstrating API functionality.
+- Backend: Implemented and debugged with team's leadership guidance.
+- Frontend: AI-assisted interface for testing and desmonstrating API functionality.
 - Database: Neon PostgreSQL.
 - API testing: curl and browser interface.
 
